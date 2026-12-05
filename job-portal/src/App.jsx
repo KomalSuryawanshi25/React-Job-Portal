@@ -1,5 +1,5 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 
 import Navbar from './components/Navbar'
 import Home from './pages/Home'
@@ -7,9 +7,7 @@ import AddJob from './pages/AddJob'
 import EditJob from './pages/EditJob'
 import Footer from './components/Footer'
 
-function App() {
-
- const [jobs, setJobs] = useState([
+const defaultJobs = [
 
   {
     id: 1,
@@ -65,7 +63,18 @@ function App() {
     joiningDate: '2026-07-20',
   },
 
-])
+]
+
+function App() {
+
+  const [jobs, setJobs] = useState(() => {
+    const saved = localStorage.getItem('jobs')
+    return saved ? JSON.parse(saved) : defaultJobs
+  })
+
+  useEffect(() => {
+    localStorage.setItem('jobs', JSON.stringify(jobs))
+  }, [jobs])
 
   const addJob = (newJob) => {
     setJobs([...jobs, newJob])

@@ -22,6 +22,7 @@ function EditJob({ jobs, updateJob }) {
            
            
 
+
             <div className='card-body p-4'>
 
               <JobForm

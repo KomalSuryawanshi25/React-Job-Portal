@@ -8,7 +8,7 @@ function Footer() {
 
         <div className='row align-items-center'>
 
-          {/* LEFT */}
+          
           <div className='col-md-6 text-center text-md-start mb-3 mb-md-0'>
 
             <h5 className='fw-bold'>
@@ -21,7 +21,6 @@ function Footer() {
 
           </div>
 
-          {/* RIGHT */}
           <div className='col-md-6 text-center text-md-end'>
 
             <p className='mb-1'>

@@ -7,7 +7,7 @@ function Home({ jobs, deleteJob }) {
 
     <>
 
-      {/* HERO SECTION */}
+     
       <div className='bg-dark text-white py-5'>
 
         <div className='container text-center'>
@@ -31,7 +31,7 @@ function Home({ jobs, deleteJob }) {
 
       </div>
 
-      {/* JOB SECTION */}
+
       <div className='container my-5'>
 
         <div className='text-center mb-4'>

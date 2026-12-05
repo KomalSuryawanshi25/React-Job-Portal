@@ -12,7 +12,6 @@ function AddJob({ addJob }) {
 
           <div className='card border-0 shadow rounded-4 overflow-hidden'>
 
-            {/* HEADER */}
             <div className='bg-info text-white text-center py-3'>
 
               <h3 className='fw-bold mb-1'>
